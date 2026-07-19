@@ -1,32 +1,42 @@
-# React + TypeScript + Vite
+<div align="center">
+  <img src="https://img.shields.io/badge/Status-Active-success.svg?style=for-the-badge" alt="Status" />
+  <img src="https://img.shields.io/badge/Tech-WebXR_|_React-blue.svg?style=for-the-badge" alt="Tech" />
+  <h1>🥽 Spatial WebXR Portfolio</h1>
+  <p>An immersive, spatial computing portfolio built for Virtual Reality and standard browsers. Features a procedurally lit 3D museum environment for exploring interactive WebGL art and 3D models.</p>
+</div>
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## 🚀 Overview
+The **Spatial WebXR Portfolio** replaces the traditional 2D scrolling website with a fully immersive, 3-dimensional virtual gallery. Built with `@react-three/xr`, this application allows users on standard desktop browsers to navigate using keyboard/mouse, while seamlessly letting users on VR headsets (like the Meta Quest or Apple Vision Pro) physically walk around the gallery.
 
-Currently, two official plugins are available:
+As a 3D designer and creative technologist, this environment serves as the ultimate showcase platform, treating digital assets like physical sculptures in a procedurally lit, moody museum.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ⚙️ Key Features
+- **Cross-Platform XR**: Works natively in standard web browsers, mobile AR, and dedicated VR headsets.
+- **Teleportation Locomotion**: Includes built-in VR controller support for teleporting smoothly around the gallery floor.
+- **Baked & Dynamic Lighting**: Utilizes global illumination techniques to make the environment look hyper-realistic while remaining performant in the browser.
+- **Spatial Audio**: Sounds are mapped directly to the 3D art pieces, growing louder as the user physically approaches them.
 
-## React Compiler
+## 🛠️ Installation & Usage
+Built with React, Vite, and React Three Fiber.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/zfryrgnci/webxr-spatial-gallery.git
+   cd webxr-spatial-gallery
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open `http://localhost:5173` in your browser. *(Note: To test VR capabilities on a local machine, you may need an XR emulator extension or HTTPS proxy).*
 
-## Expanding the Oxlint configuration
+## 🔮 Future Roadmap
+- Multiplayer support via WebRTC to allow multiple users to explore the gallery together.
+- Hand-tracking capabilities to physically "grab" and rotate the 3D models.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## ⚖️ License
+MIT License - Free for personal and commercial use.
